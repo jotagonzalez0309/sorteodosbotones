@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elige tu destino</title>
+    <meta name="description" content="Un sencillo juego de elegir tu destino con botones de colores.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Elige tu destino</h1>
+        <div id="game-area">
+            <div class="buttons-container" id="buttons-container">
+                <button class="btn btn-red" id="btn-red" aria-label="Elegir Rojo">Rojo</button>
+                <button class="btn btn-blue" id="btn-blue" aria-label="Elegir Azul">Azul</button>
+            </div>
+            <div class="result-area hidden" id="result-area" aria-live="polite">
+                <h2 id="result-message"></h2>
+                <button class="btn btn-play-again" id="btn-play-again">Volver a jugar</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
